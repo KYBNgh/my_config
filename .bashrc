@@ -20,8 +20,8 @@ umask 0077
 # History
 HISTFILE="$XDG_DATA_HOME/bash/bash_history"
 HISTCONTROL=ignoreboth
-HISTSIZE=50000
-HISTFILESIZE=100000
+HISTSIZE=5000000
+HISTFILESIZE=1000000000
 HISTIGNORE="cd:ls:ll:la:c:pwd:exit:clear:history:bg:fg:ff:lsblk:lb:#:.."
 BASH_CONFIG="$XDG_CONFIG_HOME/bash"
 

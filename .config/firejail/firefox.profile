@@ -20,7 +20,6 @@ ignore read-only ${HOME}/.mozilla/firefox/profiles.ini
 
 noblacklist ${HOME}/.cache/mozilla
 noblacklist ${HOME}/.config/mozilla
-blacklist ${HOME}/.mozilla
 noblacklist ${RUNUSER}/*firefox*
 noblacklist ${RUNUSER}/psd/*firefox*
 
@@ -31,7 +30,6 @@ mkdir ${HOME}/.cache/mozilla/firefox
 mkdir ${HOME}/.config/mozilla
 whitelist ${HOME}/.cache/mozilla/firefox
 whitelist ${HOME}/.config/mozilla
-whitelist ${HOME}/.mozilla
 
 whitelist /usr/share/firefox
 whitelist /usr/share/gnome-shell/search-providers/firefox-search-provider.ini

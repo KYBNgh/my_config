@@ -1,8 +1,7 @@
-# ~/.config/firejail/hmcl.profile
+# ~/.config/firejail/tencent_qq.profile
 include /etc/firejail/disable-common.inc
 
 private ${HOME}/.local/jails/tencent_qq
-private-dev
 noblacklist /dev/fuse
 noblacklist ${HOME}/tmp
 

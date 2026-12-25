@@ -39,7 +39,9 @@ export XDG_VIDEOS_DIR="$HOME/vid"
 export XDG_PROJECTS_DIR="$HOME/git"
 
 export PAGER=less
+# export LESS="-R -i -F -M -S"
 export LESS="-R -i -F -M -S"
+export SYSTEMD_LESS="FRXMK"
 export LESSHISTFILE="$XDG_DATA_HOME/less/less_history"
 export CALCHISTFILE="$XDG_DATA_HOME/calc/calc_history"
 export INPUTRC="$XDG_CONFIG_HOME/readline/inputrc"
@@ -72,5 +74,7 @@ fi
 
 # Launch Sway on tty1 login
 if [ -z "$WAYLAND_DISPLAY" ] && [ -n "$XDG_VTNR" ] && [ "$XDG_VTNR" -eq 1 ] && [ -x "/usr/bin/sway" ]; then
-    read -n 1 -p "Launch sway for this user? (^C for not) " QwQ && exec sway 
+    # read -n 1 -p "Launch sway for this user? (^C for not) " QwQ && exec sway 
+    printf 'Launch sway for this user? '
+    read -n 1 QwQ && kmscon-launch-gui sway 
 fi

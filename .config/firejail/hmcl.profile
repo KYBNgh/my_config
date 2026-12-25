@@ -4,8 +4,6 @@ include /etc/firejail/disable-common.inc
 
 private ${HOME}/.local/games
 
-netfilter
-
 env GTK_THEME=Reversal-Dark:dark
 env XMODIFIERS="@im=fcitx"
 env GTK_IM_MODULE=fcitx
